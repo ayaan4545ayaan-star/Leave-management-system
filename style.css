@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }                 /* padding stays inside element width */
+[hidden] { display: none !important; }        /* hidden elements stay hidden */
+body { margin: 0; font-family: system-ui, sans-serif; background: #eef3f1; color: #17302a; } /* font and colours */
+header { display: flex; justify-content: space-between; align-items: center; padding: 8px 20px; background: #14594a; color: #fff; } /* top bar */
+main { max-width: 800px; margin: auto; padding: 16px; } /* centred content */
+form { display: grid; gap: 12px; background: #fff; padding: 16px; border-top: 4px solid #14594a; } /* white form card */
+label { display: grid; gap: 4px; }            /* label above its input */
+input, button { font: inherit; padding: 8px; } /* comfortable size */
+button { background: #14594a; color: #fff; border: 1px solid #fff; border-radius: 4px; cursor: pointer; } /* green buttons */
+.scroll { overflow-x: auto; }                 /* wide tables scroll on phones */
+table { width: 100%; border-collapse: collapse; background: #fff; } /* clean table */
+th, td { border-bottom: 1px solid #cdd; padding: 8px; text-align: left; } /* row lines */

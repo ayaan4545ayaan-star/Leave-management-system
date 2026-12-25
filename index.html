@@ -1,0 +1,42 @@
+<!DOCTYPE html> <!-- HTML5 document -->
+<html lang="en"> <!-- page language is English -->
+<head> <!-- page settings -->
+  <meta charset="UTF-8"> <!-- supports all characters -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- fits mobile screens -->
+  <title>Leave Management System</title> <!-- browser tab title -->
+  <link rel="stylesheet" href="style.css"> <!-- loads the styles -->
+</head>
+<body> <!-- visible page -->
+  <header><h1>Leave Register</h1><button id="logout" hidden>Log out</button></header> <!-- title bar; logout hidden until login -->
+  <main> <!-- main content -->
+    <form id="loginForm"> <!-- login screen -->
+      <h2>Employee login</h2> <!-- heading -->
+      <label>Username <input id="user" required></label> <!-- username box, cannot be empty -->
+      <label>Password <input id="pass" type="password" required></label> <!-- hidden password box -->
+      <button>Log in</button> <!-- submits the form -->
+      <p>Demo: asha / 1234, ravi / 1234, admin / admin</p> <!-- test accounts for the recruiter -->
+    </form>
+    <section id="employee" hidden> <!-- employee screen -->
+      <h2 id="welcome"></h2> <!-- filled with the user's name -->
+      <p id="balance"></p> <!-- filled with leave balance -->
+      <form id="leaveForm"> <!-- apply leave form -->
+        <label>From <input id="from" type="date" required></label> <!-- start date -->
+        <label>To <input id="to" type="date" required></label> <!-- end date -->
+        <label>Reason <input id="reason" required maxlength="100"></label> <!-- reason, up to 100 characters -->
+        <button>Apply leave</button> <!-- submits request -->
+      </form>
+      <h2>Leave history</h2> <!-- heading -->
+      <div class="scroll"><table id="history"></table></div> <!-- table filled by JavaScript -->
+    </section>
+    <section id="admin" hidden> <!-- admin dashboard -->
+      <h2>Admin dashboard</h2> <!-- heading -->
+      <p id="stats"></p> <!-- request counts -->
+      <h2>Leave balances</h2> <!-- heading -->
+      <div class="scroll"><table id="balances"></table></div> <!-- balance per employee -->
+      <h2>All requests</h2> <!-- heading -->
+      <div class="scroll"><table id="requests"></table></div> <!-- approve or reject here -->
+    </section>
+  </main>
+  <script src="app.js"></script> <!-- loaded last so the elements already exist -->
+</body>
+</html>
