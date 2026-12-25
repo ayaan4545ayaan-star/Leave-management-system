@@ -26,4 +26,4 @@ Server-side security, shared database, holidays, notifications.
 - **Required services:** GitHub and Vercel accounts.
 - **Deploy:** push the files to GitHub, then in Vercel choose Add New → Project, import the repository, keep the preset "Other" and click Deploy.
 - **Update:** push a commit to the main branch; Vercel redeploys automatically.
-- **Live URL:** ADD-YOUR-URL-HERE
+- **Live URL:** https://github.com/ayaan4545ayaan-star/Leave-management-system#live-url
